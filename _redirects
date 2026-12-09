@@ -1,0 +1,3 @@
+# Replace the placeholder with your actual Render service hostname after deploying it.
+# Example: https://travelai-api.onrender.com/api/*  /api/:splat  200
+https://YOUR-RENDER-SERVICE.onrender.com/api/*  /api/:splat  200
