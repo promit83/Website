@@ -31,3 +31,6 @@ This Blueprint uses SQLite on Render's free instance for initial testing. Free i
 - Netlify's rewrite keeps the browser calling `/api/...` on the same site origin, which also avoids relying on cross-site browser cookies.
 - The frontend's `API_BASE_URL` and admin `API` remain empty intentionally; do not paste the Render URL into those JavaScript variables when using this proxy.
 - Never share `.env`, passwords, JWT secrets, or API keys.
+
+## Node.js version
+This project pins Node.js to 22.x in `package.json` because `better-sqlite3` is a native module and the uploaded build log shows it failing to compile under Node.js 26. Keep the Render service on Node.js 22.x.
