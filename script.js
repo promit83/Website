@@ -1,6 +1,6 @@
 // If your frontend and backend are hosted on different domains, put your backend URL here.
 // Example: const API_BASE_URL = "https://your-api.onrender.com";
-const API_BASE_URL = "";
+const API_BASE_URL = "https://website-1-ddc2.onrender.com";
 
 let destinations = [
   {name:"Dubai",country:"United Arab Emirates",flag:"🇦🇪",region:"Middle East",type:"City • Luxury",cost:{budget:75,moderate:160,luxury:380},spots:["Burj Khalifa","Dubai Mall","Al Fahidi Historic District","Dubai Marina","Desert Safari"],image:"https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"},
